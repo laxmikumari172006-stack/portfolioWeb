@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: rgb(134, 4, 86);
+            color: white;
+        }
+
+        nav{
+            display: flex;
+            width: 100%;
+            justify-content: space-around;
+            align-items: center;
+            height: 50px;
+            background-color: rgb(104, 3, 82);
+            position: sticky;
+            position: fixed;
+        }
+
+        nav ul{
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: rgb(238, 235, 237);
+        }
+
+        nav ul li a:hover{
+            color: pink;
+            font-size: 1.2rem;
+        }
+
+        main hr{
+            border: 0;
+            background-color: rgb(134, 14, 126);
+            height: 1.2px;
+            margin: 40px 84px;
+        }
+
+
+        .left{
+            font-size:40px;
+            color: rgb(249, 106, 242);
+            
+        }
+
+        #Home > div {
+            width: 100%;
+        }
+        
+
+        #Home{
+            display: flex;
+            justify-content: space-around;
+            margin: 5px 0;
+            align-items: center;
+        }
+
+        .leftSection{
+            width:50%;
+            font-size:30px;
+            text-align: center;
+        }
+
+        .rightSection img{
+            width: 250PX;
+            float: right;
+            padding: 50PX;
+            margin:50px;
+
+        }
+        .purple{
+            color: rgb(179, 35, 148);
+        }
+        
+        #element{
+             color: rgb(179, 35, 148);
+        }
+        #About{
+            justify-content: space-around;
+            margin: 10px;
+            padding: 10px;
+            align-items: center;
+            max-width: 100%;
+            background-color: rgb(150, 55, 159);
+        }
+        #About p{
+            margin: 30px;
+            font-size: 20px;
+            padding: 30px;
+
+        }
+         
+
+        body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f58bc5;
+}
+
+#About h1 {
+  text-align: center;
+  padding: 35PX;
+  margin-bottom: 35px;
+  color: #150115f5;
+  font-size: 50px;
+}
+
+.hidden {
+  display: none;
+}
+
+#Skills{
+    background-color: #b56792;
+    padding: 20px;
+    margin: 10px;
+    width: 1200px;
+    height: 500px;
+}
+
+#Skills h1{
+    color: rgb(50, 7, 40);
+    font-size: 100px;
+    text-align: center;
+    padding: 10px;
+    
+
+}
+#Contact{
+    background-color: #b56792;
+    padding: 20px;
+    margin: 10px;
+    width: 1200px;
+    height: 500px;
+}
+
+#projects {
+  padding: 60px 20px;
+  background-color: #a31e91;
+  width: 1200px;
+}
+
+#projects h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.project-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.project-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.project-card span {
+  font-size: 14px;
+  color: #007bff;
+  font-weight: 600;
+}
+
+    #contact{
+      padding: 80px 10%;
+    }
+
+    .section-title{
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 50px;
+      color: #7f0573;
+    }
+
+    .contact-container{
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Left Side */
+
+    #contact-info{
+      flex: 1;
+      min-width: 300px;
+      background-color: #f99bea;
+    }
+
+    #contact-info h1{
+      font-size: 45px;
+      margin-bottom: 20px;
+      text-align: center;
+      padding: 20px;
+      color: #160615;
+    }
+
+    #contact-info p{
+      margin-bottom: 15px;
+      line-height: 1.7;
+      color: #0d0d0e;
+    
+    }
+
+    .info-box{
+      margin-top: 25px;
+    }
+
+    .info-box div{
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    /* Right Side */
+
+    #contactForm{
+      flex: 1;
+      width: 500px;
+      background: #050505;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(173, 137, 137, 0.3);
+      position: relative;
+      left:600px;
+
+    }
+
+    .input-box{
+      margin-bottom: 20px;
+    }
+
+    .input-box input,
+    .input-box text{
+      width: 470px;
+      padding: 15px;
+      border: none;
+      outline: none;
+      border-radius: 10px;
+      background: #334155;
+      color: white;
+      font-size: 16px;
+    }
+
+    #message{
+      height: 120px;
+      width: 500px;
+      background-color: #fbf6f6;
+      resize: none;
+      border-radius: 10px;
+      padding: 10px;
+  
+    }
+
+    .btn{
+      width: 500px;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover{
+      background: #0ea5e9;
+      transform: scale(1.02);
+    }
+
+    @media(max-width:768px){
+
+      .section-title{
+        font-size: 32px;
+      }
+
+      #contact-container{
+        flex-direction: column;
+      }
+
+    }
+    .class{
+      background-color:#f0e5ed;
+      padding: 8px;
+      border-radius: 20px;
+      font-size: 15px;
+
+    }
+    .rightSection img{
+      width: 400px;
+    }
+
+
+
+      
+
+
+
+
+    </style>
+
+</head>
+<!-- 
+<title>JS Example</title> -->
+<body>
+    <!-- nav bar -->
+    <header>
+        <nav>
+            <div class="left">Laxmi's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#projects">Project</a></li>
+                    <li><a href="#contact-info">Contact</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="Home">
+            <div class="leftSection">
+                Hello, My name is <span class="purple">Laxmi kumari</span>
+                <div>and I am a Passionate</div>
+                <div>Web developer</div>
+                  <span id="element"></span>
+
+            </div>
+            <div class="rightSection">
+                <img src="image.png" alt="girl">
+            </div>
+
+        </section>
+        <hr>
+
+        <!-- About section -->
+
+        <section id="About">
+            <h1> About </h1>
+            <p>Hello! My name is <b> Laxmi Kumari</b>
+            I am a passionate Web Developer and Web Desighner.
+           I love creating beautiful and user-friendly websites.
+           I’m a motivated fresher with a strong interest in computer-based work and web development. I have completed my 12th education and gained basic knowledge in computer applications and front-end web technologies.
+            I am familiar with MS Word, Excel, data entry, internet operations, and also have hands-on practice with HTML, CSS, and JavaScript for creating simple and responsive web pages. I enjoy learning new skills and improving my technical abilities through continuous practice and small projects.
+As a beginner, I believe in discipline, consistency, and self-growth. I am eager to work in a professional environment where I can apply my knowledge, gain real-world experience, and grow step by step in my career.
+        </p>
+
+        <button class="class">Download Resume</button>
+        </section>
+
+        <!-- Skills Section -->
+
+        <section id="Skills">
+            <h1>Skills</h1>
+            <ul id="skillsList">
+                <li>HTML</li>
+                <li>CSS3</li>
+                <li>Java Script</li>
+                <li>Responsive Design</li>
+                <li>MS Word</li>
+                <li>MS Excel</li>
+                <li>Power Point</li>
+                <li>Typing Skills</li>
+                <li>Computer Basics</li>
+                <li>Communication Skills</li>
+            </ul>
+
+        </section>
+
+        <!-- Projects Section -->
+
+        <section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>
+        A personal portfolio website created using HTML and CSS to showcase
+        my skills, education, and projects.
+      </p>
+      <span>HTML • CSS</span>
+    </div>
+
+    <div class="project-card">
+      <h3>Login Page Design</h3>
+      <p>
+        A responsive login page with clean UI design using HTML and CSS.
+      </p>
+      <span>HTML • CSS</span>
+    </div>
+
+    <div class="project-card">
+      <h3>Resume Web Page</h3>
+      <p>
+        An online resume layout including About, Skills, and Contact sections.
+      </p>
+      <span>HTML • CSS • JavaScript</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- contact me -->
+
+ <div id="contact-info">
+  
+  <h1>Contact Me</h1>
+
+        <h3>Let's Work Together</h3>
+
+        <div class="conatct-container">
+           <p>
+          Feel free to contact me for portfolio projects,
+          freelance work,
+           collaborations, or any creative ideas.
+        </p>
+
+        <div class="info-box">
+          <div>📧 laxmikumari56059@gmail.com</div>
+          <div>📱 +91 7838027447</div>
+          <div>📍 Delhi, India</div>
+        </div>
+
+      </div>
+
+
+
+<form id="contactForm">
+
+
+<div class="input-box">
+<input type="text" id="name" placeholder="Your Name" required>
+</div>
+
+<div class="input-box">
+<input type="email" id="email" placeholder="Your Email" required>
+</div>
+
+<div class="input-box">
+<textarea id="message" placeholder="Your Message"></textarea>
+</div>
+
+<button type="submit" class="btn">
+Send Message
+</button>
+
+</form>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
